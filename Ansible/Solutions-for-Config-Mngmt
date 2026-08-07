@@ -1,0 +1,9 @@
+#1.2 Solution for Configuration Management
+
+- Puppet: The leading solution in 2000's and 2010's.
+- Chef: A smaller solution that uses a Ruby-based syntax to provide configurations.
+	Relatively difficult to learn.
+- SaltStack: A smaller solution that uses YAML to define the configuration.
+- Ansible: "Owned" by Red Hat, based on Python, uses YAML to define the confiurations.
+- Terraform: Commonly mistaken for CaC solution, but really is an Iac soltion.
+
