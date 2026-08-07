@@ -1,0 +1,11 @@
+#1.3 Configuration as Code and DevOps
+
+- In configuration management, the configuration is provided as code.
+- To manage versions of the code, DevOps technologies are typically used. 
+- In DevOps, pipelines can be used to ditinguish between pre-production and production.
+- These pipelines are often implementd using Git Repositories. 
+- By commiting the latest version of the configuration to a Git repository, it can be ensured that all users are using the same version of the configuration.
+- In bigger enviroments, it is recommended to provide access to centrally-managed
+	declartive, configuration files using Git repositories.
+- In smaller enviroments manifest files are normally stored on the operator/developer workstation.
+
