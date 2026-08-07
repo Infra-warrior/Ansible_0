@@ -1,0 +1,43 @@
+#1.1 What is Configuration Management
+
+-- Understanding Configuration Management
+
+- To tell a computer what it needs to be doing, it uses configuration.
+- On Linux, configuration is stored in many different files, which are normally in a readable text format. 
+- On Windows, configuration is mainly stored in the registry.
+- Hardware appliances also make use of configuration.
+- If a limited numember of devices is used, configuration can be managed directly. 
+
+-- Large Scale Envirmoents and configuration
+
+- In large enviroments like cloud and datacenters, managing configurations for individual servers is not efficient.
+- That's where configuration management solutions come in.
+- A configuration management solution manages configuration in a centralized way,
+	from where it can be used to control the managed devices.
+- Some configuration management solutions have an agent that pulls configuration 
+	from the configuration management solution.
+- Other solutions use a push mechanish, where the configuration is pushed from the 
+	configuration manager to the managed devices. 
+- To work with the managed devices, something is required on the device for the
+	configuration manager to access it.
+
+-- Managing Configuration on Different Systems
+
+- To ensure that configuration management happens efficiently on a wide variety 
+	of systems, different elements may be used:
+	- Variable to store dynamic values
+	- Facts to discover properties of the managed systems
+- Based on these variables and facts, conditionals can be used to apply relevant configuration.
+
+--  What is COnfiguration as Code
+
+- Configuration as Code is about managing configuration in the way that developers manage software code,
+	- DevOps Pipelines
+	- Git repositories
+	- Manifest files that declare the desired state
+- Infrastructre as Code uses a comparable solution to define infrastrucutre components, which
+	can also be done perfectly sing manifest files.
+- CaC solutions can also manage infrastrucure.
+- IaC solution typically rely upon CaC solutions to manage configurations.
+
+-------------------------------------------------------
