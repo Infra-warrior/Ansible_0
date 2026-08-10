@@ -1,0 +1,15 @@
+#1.5 Working with Ansible in Small Enviroment
+
+- In smaller enviroments, the common approach is to use the ansible and ansible-playbook command directly on playbooks that are stored on the operator workstation.
+- The Ansible operator has to make sure the required Ansible content collections are installed locally, or else playbooks won't work.
+- Even in small enviroments, it does make sense to manage playbok versions by using Git repositories as it makes version management a lot easier.
+
+
+#1.6 Working with Ansible in Large Enviroment
+
+- In large enviroments, multiple operators and developers are using Ansible to manage assets.
+- To guarantee a consistent way of working, the playbooks should be centrally stored in a Git repository or another centralized content management system.
+- To ensure that all staff has a ready-to-use enviroment, a fine-tunes version of Ansible Navigator containing all required content collections can be used. 
+- As Ansible Navigator is container-based, specific container images can be created that contain all required collection and other dependencies. 
+- This ensures it is no longer necessary to install specific components like Ansible Content Collections and Python libraries. 
+

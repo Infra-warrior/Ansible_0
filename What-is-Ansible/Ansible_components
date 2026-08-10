@@ -1,0 +1,27 @@
+#1.4 Ansible Components
+
+-- Ansible Components
+
+- Modules are python scripts that are used to amange platform-specific features.
+- Many modules are available, that target a wide range of specific platforms and/or functionality.
+- Since Ansible 2.9, Ansible Content Collections are provided to manage modules. 
+- While installing Ansible, only specific core collections are provided; other collections need to be installed seperatly.
+- Most collection are publically available through galaxy.ansible.com
+
+-- Ansible Enviroment
+
+- The Ansible control node is used for managing assets.
+- On the control node, the Ansible operator uses specific commands to manage Ansible-managed devices. 
+- The ansible command is used to push configuration to managed devices by addressing modules directly.
+- The ansible-playbook command is used to manage systems configurations using declarative YAML files.
+- To have these commands work correctly, additional components are often required. 
+- The ansible-navigator utility is based on a container image, and includes Ansible content collections relevant to a specific enviroment. 
+
+-- Ansible Playbook
+
+- The playbook is the CaC manifest file written in YAML format. It describes the desired state of a managed system.
+- While using a playbook, the current state of the system is compared to the desired state as described on the playbook, and if there is a difference, the current state will be updated.
+- Playbook should be developed to be idempotent, which means that regardless the current state of the system, the result should always be the same.
+- Roles provide common functionality that can easily be included in a playbook. 
+- Plugins can be used to add specific functionality to Ansible.
+ 
