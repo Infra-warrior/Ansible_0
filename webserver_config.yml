@@ -1,0 +1,17 @@
+---
+- name: Install package
+  hosts: all
+  become: true
+  vars: 
+    pkgs_server: 
+      - httpd
+      - tree
+      - autofs
+      - firewalld
+    status: removed
+  tasks:
+    - name: Install {{ pkgs_server }} is {{ status }} on managed hosts
+      ansible.builtin.dnf:
+        name: "{{ pkgs_server }}"
+        state: "{{ status }}"
+

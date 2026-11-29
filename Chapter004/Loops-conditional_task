@@ -1,0 +1,9 @@
+Using loops makes it possibe to avoid writing multiple tasks that use the same module. 
+
+To iterate a task over a set of items, you can use  the loop keyword. You can configure loops to a repeat a task using each items in a list, the contents  of each  of the files in a list, a generated sequence of numbers, or using more complicated structures. 
+
+
+--Simple Loops
+		A simple loop iterates a task over a list of items. The loop keyword is added to the task, and takes as a value the list of items over which the task should be iterated. The loop variable item holds the value used during each iteration. 
+
+

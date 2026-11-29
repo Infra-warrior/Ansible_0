@@ -1,0 +1,10 @@
+---
+- name: Add a single line into users.txt
+  hosts: server_c 
+  tasks:
+    - name: Insert and append a single line
+      ansible.builtin.lineinfile:
+        path: /home/student/users.txt
+        line: This is my single line append via lineinfile module
+        state: present
+

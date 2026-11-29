@@ -1,0 +1,52 @@
+#Ansible Variables
+	Ansible supports variables that can be used to store values that can be reused throughout files in an Ansible project. 
+	Variables provide a convenient way to manage dynamic values for a given enviroment in your Ansible project. Examples of values 
+	that variables might contain include:
+Examples:
+- Users to create 
+- Packages to install
+- Services to restart
+- Files to remove
+
+#Naming Variables
+	Variables names must start with a letter, and they can only contain letters, numbers, and underscores.
+
+#Defining Variables
+
+Variables can be defined in variety of places in an Ansible project. If a variable is set using the same name in two places, 
+and those settings have different values, Precedence determines which value is used. 
+
+
+You can set a variable that affects a group of hosts or only individual hosts. Some variables are facts that can be set by ANsible based on the configuration of a system.
+
+---The following list shows ways to define a variable, ordered from lowest to the highest precedence.------
+
+-- Group variables defined in the Inventory.
+-- Group variables defined in files in a group_vars subdirectory in the same directory as the inventory or the playbook.
+-- Host variables defined in the inventory
+-- Host variables defined in files in a host_vars subdirectory in the same directory as the inventory or the playbook.
+-- Host facts, discovered at runtime.
+-- Play variables in the playbook (vars and vars_files)
+-- Task variables
+-- Extra variables defined on the command line. 
+
+Example of Using variable in playbooks:
+
+---using or defining variables in playbook----
+- hosts: all
+  vars:
+    user: joe
+    home: /home/joe
+----------------------------------------------
+
+---Using or defining variable files in playbook ---
+- host: all
+  vars_files:
+    - vars/users.yml
+---------------------------------------------------
+
+#Using variables in Playbooks
+	You can use the variables in tasks. Variables are referenced by placing the variable name in double braces ({{}}) ansible substitutes the variable with its value when the task is executed. 
+
+ 
+

@@ -1,0 +1,33 @@
+---
+- name: Tasks failure exercise
+  hosts: server_a
+  become: true
+  ignore_errors: true
+  force_handlers: true
+  tasks:
+    - name: T-1 Install firewall package
+      ansible.builtin.dnf:
+        name: firewall
+        state: installed
+
+    - name: T-2 copy apache cfg file
+      ansible.builtin.copy:
+        src: httpd.conf
+        dest: /etc/httpd/conf/httpd.conf
+      notify: Restart apache service
+  
+    - name: T-3 Add user on server_a
+      ansible.builtin.user:
+        name: User
+        state: present
+
+    - name: T-4 Start firewalld service
+      ansible.builtin.service:
+        name: firewalld
+        state: started
+
+  handlers:
+    - name: Restart apache service
+      ansible.builtin.service:
+        name: httpd
+        state: restarted

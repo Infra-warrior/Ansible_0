@@ -1,0 +1,9 @@
+---
+- name: Change users.txt file selinux label
+  hosts: server_c
+  tasks:
+    - name: Fix default label of the file
+      ansible.builtin.file:
+        path: /home/student/users.txt
+        setype: _default
+      

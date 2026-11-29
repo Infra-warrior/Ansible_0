@@ -1,0 +1,28 @@
+---
+- name: Using Block Rescue Always tasks on managed host
+  hosts: server_b
+  become: true
+  tasks:  
+    - name: T-1 Block tasks, T-2 Rescue, T-3 always
+      block:
+        - name: Install apache webserver package on server_b
+          ansible.builtin.dnf:
+            name: httpd
+            state: present
+
+      rescue:
+        - name: Install nginx webserver package on server_b
+          ansible.builtin.yum:
+            name: nginx
+            state: Installed
+
+
+      always:
+        - name: Start webserver services
+          ansible.builtin.service:
+            name: "{{ item }}"
+            state: started
+          loop:
+            - httpd
+            - nginx
+

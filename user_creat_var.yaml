@@ -1,0 +1,9 @@
+---
+- name: Using Inventory variable to create user on managed host
+  hosts: all
+  become: true
+  tasks: 
+    - name: Create user on managed hosts
+      ansible.builtin.user:
+        name: "{{ user }}"
+        state: present

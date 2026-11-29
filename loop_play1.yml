@@ -1,0 +1,20 @@
+---
+- name: Install multiple package without loop and start multiple service with loop
+  hosts: server_c
+  become: true
+  vars:
+    pkg:
+      - httpd
+      - firewalld
+  tasks:
+    - name: Install httpd firewald package on server_b
+      ansible.builtin.dnf:
+        name: "{{ item }}"
+        state: present
+      loop: "{{ pkg }}"
+
+    - name: Start httpd firewalld on server_b
+      ansible.builtin.service:
+        name: "{{ item }}"
+        state: started
+      loop: "{{ pkg }} "

@@ -1,0 +1,13 @@
+---
+- name: Copy users.txt file on server_c
+  hosts: server_c
+  become: true
+  tasks:  
+    - name: Copy text file on managed host with some different attributes
+      ansible.builtin.copy:
+        src: tasks/users.txt
+        dest: /home/student
+        owner: student
+        group: student
+        mode: 0600
+        setype: samba_share_t

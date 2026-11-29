@@ -1,0 +1,19 @@
+Jinja2 uses for statement to provide looping functionality. In the following example, the users variable has a list of values. The user variable is replaced with all the values in the users variable, one value per line.
+
+syntax:
+	{% for user in users %}
+		{{ user	}}
+	{% endfor %}}
+
+You need to use Magic Variable:
+
+Ansible sets some special variables automatically. These magic variables canalso be useful to get information specific to a particular managed host.
+
+Magic variable names are reserved, so you should not define variables with these name. Four of the most useful magic variable are:
+
+- hostvars
+- group_names
+- groups
+- inventory_hostname
+
+

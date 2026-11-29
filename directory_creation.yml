@@ -1,0 +1,9 @@
+---
+- name: Create Directory into /etc on managed host
+  hosts: server_a
+  become: true
+  tasks:
+    - name: Create new dir with the name of node-dir on server_a
+      ansible.builtin.file:
+        path: /etc/node1-dir
+        state: directory

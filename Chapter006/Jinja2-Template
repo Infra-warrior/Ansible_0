@@ -1,0 +1,10 @@
+Deploying Custom Files with Jinja2.
+
+The ansible.builtin Ansible content collection provides a number of modules
+that can be sed to modify existing files. These include lineinfile and blockinfile, 
+among others. However, they are not always easy to use effectiveky and correctly.
+
+The template are in .j2 format, these template contain src, facts/variable. 
+
+
+The task, we will use jinja2 template to modify /etc/motd/ to update the template, and then use that to change the banner of ssh for all the server's.

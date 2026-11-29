@@ -1,0 +1,16 @@
+{# This jinja-2 template for updating all server motd file#}
+
+############################################################
+
+Welcome to {{ ansible_hostname }},
+{{ ansible_fqdn }} IPv4 address are {{ ansible_default_ipv4.address }},
+{{ ansible_hostname }} distribution are {{ ansible_distribution }} &
+Distribution version are {{ ansible_distribution_version }},
+{{ ansible_distribution }} kernel version with release are {{ ansible_kernel }}.
+
+############################################################
+
+If any query related to server, contact {{ boss }}.
+
+############################################################
+

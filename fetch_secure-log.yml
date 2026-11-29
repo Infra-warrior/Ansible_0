@@ -1,0 +1,10 @@
+---
+- name: Using fetch module 
+  hosts: server_c
+  become: true
+  tasks:  
+    - name: Retrive all secure logs file from managed hosts
+      ansible.builtin.fetch:
+        src: /var/log/secure
+        dest: secure_logs
+

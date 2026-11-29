@@ -1,0 +1,13 @@
+---
+- name: Create or edit index.html file on servera
+  hosts: testing
+  become: true
+  tasks:
+    - name: Add a new content into html file
+      ansible.builtin.copy:
+        dest: "{{ default_html_file }}"
+
+    - name: Create another html file
+      ansible.builtin.copy:
+        content: "Ansible Managed Web Node \n"
+        dest: "{{ org_html_file }}"

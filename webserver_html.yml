@@ -1,0 +1,16 @@
+---
+- name: start webserver service
+  hosts: all
+  become: true
+  vars:
+    webserver_svc: httpd
+  tasks:
+    - name: Start {{ webserver_svc }} service on managed hosts
+      ansible.builtin.service:
+        name: "{{ webserver_svc }}"
+        state: started
+
+    - name: Create index.html file on managed host
+      ansible.builtin.copy:
+        content: "{{ server_name }}"
+        dest: /var/www/html/index.html

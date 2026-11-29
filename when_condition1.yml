@@ -1,0 +1,16 @@
+---
+- name: Using when condition with ansible facts
+  hosts: all
+  become: True
+  vars:
+    supported_distros:
+      - RedHat
+      - Ubuntu
+      - Fedora
+      - Rocky
+  tasks:
+    - name: Stop and enable apache service on server_c when condition met with distros
+      ansible.builtin.service:
+        name: httpd
+        state: stopped
+      when: ansible_distribution in supported_distros

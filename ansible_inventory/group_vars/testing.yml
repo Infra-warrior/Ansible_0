@@ -1,0 +1,2 @@
+default_html_file: /var/www/html/index.html
+org_html_file: /var/www/html/org.html

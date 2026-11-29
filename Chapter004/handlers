@@ -1,0 +1,11 @@
+Ansible modules are designed to be idempotent. This means that if you run a laybook multiple times, the result is always the same.
+You can run plays and their tasks multiple times, but managed hosts are only changed if those changes are required to get the managed hosts 
+to the desired state. 
+
+However, sometimes when a task does make a change to the system, a further task might need to be run. 
+
+handlers is triggered by notified
+
+It needs to be added with main task. handler is case sensitive. 
+
+

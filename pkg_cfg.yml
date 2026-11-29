@@ -1,0 +1,5 @@
+---
+webserver_pkg: nginx
+webserver_svc: nginx
+webserver_default_html_path: /usr/share/nginx/html/index.html
+

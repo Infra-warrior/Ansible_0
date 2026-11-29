@@ -1,0 +1,9 @@
+---
+ansible-navigator:
+  playbook-artifact:
+    enable: false
+#  execution-enviroment:
+#    image: registry.redhat.io/ansible-automation-platform-24/ee-supported-rhel9
+#    pull:
+#       policy: missing
+  mode: stdout

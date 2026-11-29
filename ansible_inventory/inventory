@@ -1,0 +1,12 @@
+server_a 
+server_b
+server_c 
+
+[prod]
+server_a 
+server_b
+
+[testing]
+server_b
+server_c
+

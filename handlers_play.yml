@@ -1,0 +1,16 @@
+---
+- name: Install apache to all managed hosts
+  hosts: all
+  become: true
+  tasks:
+    - name: Install apache webserver
+      ansible.builtin.dnf:
+        name: httpd
+        state: present
+      notify: Start apache weserver
+
+  handlers:
+    - name: Start apache webserver
+      ansible.builtin.service:
+        name: httpd
+        state: started

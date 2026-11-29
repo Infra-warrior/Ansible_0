@@ -1,0 +1,16 @@
+# Ansible logs and artifacts
+*.log
+*.retry
+*-artifact-*.json
+.ansible/
+
+# Secrets and vault files
+*vault_pass*
+.vault_pass
+*.key
+*.pem
+
+# Course PDFs and local archives
+*.pdf
+*.zip
+*.gz

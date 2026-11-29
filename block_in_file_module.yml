@@ -1,0 +1,14 @@
+---
+- name: Add multiple lines together
+  hosts: server_c
+  tasks:
+    - name: Insert multiple lines
+      ansible.builtin.blockinfile:
+        path: /home/student/users.txt
+        block:  |
+          This is my 5th line.
+          This is my 6th line.
+          This is my 7th line.
+          This is my 8th line.
+        marker: "# {mark} Ansible custom markerline" 
+        state: present

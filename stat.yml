@@ -1,0 +1,13 @@
+---
+- name: Reterive users.txt file extra information from server_c
+  hosts: server_c
+  tasks:
+    - name: Get A,M,C time of users.txt file from /home/student
+      ansible.builtin.stat:
+        path: /home/student/users.txt
+      register: result
+
+    - name: debugging result variable on terminal
+      ansible.builtin.debug:
+        msg: "{{ result }}"
+

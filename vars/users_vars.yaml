@@ -1,0 +1,11 @@
+---
+users:
+  prod:
+    First_name: Ashish
+    Middle_name: Prasad
+    Last_name: Semwal
+
+  dev:
+    First_name: Admin
+    Last_name: CHD
+    Home_dir: /home/Admin

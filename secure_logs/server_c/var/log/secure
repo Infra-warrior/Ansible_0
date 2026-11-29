@@ -1,0 +1,478 @@
+Nov 20 08:53:32 serverc polkitd[774]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 20 08:53:32 serverc polkitd[774]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 20 08:53:32 serverc polkitd[774]: Finished loading, compiling and executing 13 rules
+Nov 20 08:53:32 serverc polkitd[774]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 20 08:53:34 serverc sshd[957]: Server listening on 0.0.0.0 port 22.
+Nov 20 08:53:34 serverc sshd[957]: Server listening on :: port 22.
+Nov 20 08:53:35 serverc systemd[1095]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 20 08:53:35 serverc gdm-launch-environment][1031]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 20 08:53:37 serverc polkitd[774]: Registered Authentication Agent for unix-session:c1 (system bus name :1.25 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 21 19:09:26 serverc polkitd[774]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 21 19:09:26 serverc polkitd[774]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 21 19:09:27 serverc polkitd[774]: Finished loading, compiling and executing 13 rules
+Nov 21 19:09:27 serverc polkitd[774]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 21 19:09:28 serverc sshd[952]: Server listening on 0.0.0.0 port 22.
+Nov 21 19:09:28 serverc sshd[952]: Server listening on :: port 22.
+Nov 21 19:09:28 serverc systemd[1082]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 21 19:09:28 serverc gdm-launch-environment][1026]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 21 19:09:31 serverc polkitd[774]: Registered Authentication Agent for unix-session:c1 (system bus name :1.25 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 21 19:28:37 serverc sshd-session[2492]: Accepted publickey for student from 192.168.122.44 port 49258 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 21 19:28:37 serverc systemd[2496]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 19:28:37 serverc sshd-session[2492]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 19:28:38 serverc sudo[2717]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-hzhqsbiqbqjkwwdedymacbvmgflyxgkf ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795269517.734867-23-221844881676977/AnsiballZ_setup.py'
+Nov 21 19:28:38 serverc sudo[2717]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 19:28:54 serverc sudo[2717]: pam_unix(sudo:session): session closed for user root
+Nov 21 19:28:55 serverc sudo[2933]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-pqqftmagytakhvxpnugfziykcwwtevmt ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795269534.664118-63-106860613350413/AnsiballZ_dnf.py'
+Nov 21 19:28:55 serverc sudo[2933]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 19:30:47 serverc groupadd[2972]: group added to /etc/group: name=apache, GID=48
+Nov 21 19:30:47 serverc groupadd[2972]: group added to /etc/gshadow: name=apache
+Nov 21 19:30:47 serverc groupadd[2972]: new group: name=apache, GID=48
+Nov 21 19:30:47 serverc useradd[2981]: new user: name=apache, UID=48, GID=48, home=/usr/share/httpd, shell=/sbin/nologin, from=none
+Nov 21 19:30:50 serverc sudo[2933]: pam_unix(sudo:session): session closed for user root
+Nov 21 19:30:51 serverc sshd-session[2514]: Connection closed by 192.168.122.44 port 49258
+Nov 21 19:30:51 serverc sshd-session[2492]: pam_unix(sshd:session): session closed for user student
+Nov 21 19:41:46 serverc polkitd[774]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 21 19:41:46 serverc polkitd[774]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 21 19:41:46 serverc polkitd[774]: Finished loading, compiling and executing 13 rules
+Nov 21 19:41:46 serverc polkitd[774]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 21 19:41:47 serverc sshd[944]: Server listening on 0.0.0.0 port 22.
+Nov 21 19:41:47 serverc sshd[944]: Server listening on :: port 22.
+Nov 21 19:41:47 serverc systemd[1086]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 21 19:41:48 serverc gdm-launch-environment][1042]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 21 19:41:50 serverc polkitd[774]: Registered Authentication Agent for unix-session:c1 (system bus name :1.25 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 21 19:42:03 serverc sshd-session[2461]: Accepted publickey for student from 192.168.122.44 port 47884 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 21 19:42:03 serverc systemd[2465]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 19:42:03 serverc sshd-session[2461]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 19:42:04 serverc sudo[2684]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ojqgpfvzkbthafuznfzcrduauwebtroz ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795270323.9120166-24-90347604496205/AnsiballZ_setup.py'
+Nov 21 19:42:04 serverc sudo[2684]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 19:42:20 serverc sudo[2684]: pam_unix(sudo:session): session closed for user root
+Nov 21 19:42:21 serverc sudo[2898]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-zzifoceyprbwrljvtekfiuhyyuwiyxfn ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795270341.005422-63-212128741652961/AnsiballZ_dnf.py'
+Nov 21 19:42:21 serverc sudo[2898]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 19:42:31 serverc sudo[2898]: pam_unix(sudo:session): session closed for user root
+Nov 21 19:42:32 serverc sshd-session[2481]: Connection closed by 192.168.122.44 port 47884
+Nov 21 19:42:32 serverc sshd-session[2461]: pam_unix(sshd:session): session closed for user student
+Nov 21 19:44:52 serverc sshd-session[3204]: Accepted publickey for student from 192.168.122.44 port 34336 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 21 19:44:52 serverc systemd[3208]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 19:44:52 serverc sshd-session[3204]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 19:44:53 serverc sudo[3427]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ervxmczvpkesmrzbeamcvwickznundhc ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795270492.4688516-23-122890462511693/AnsiballZ_setup.py'
+Nov 21 19:44:53 serverc sudo[3427]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 19:45:09 serverc sudo[3427]: pam_unix(sudo:session): session closed for user root
+Nov 21 19:45:09 serverc sudo[3641]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-tslxoiucoczifpflcjivatjojfcxfkuq ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795270509.3032317-63-83522974665773/AnsiballZ_dnf.py'
+Nov 21 19:45:09 serverc sudo[3641]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 19:45:19 serverc sudo[3641]: pam_unix(sudo:session): session closed for user root
+Nov 21 19:45:19 serverc sshd-session[3224]: Connection closed by 192.168.122.44 port 34336
+Nov 21 19:45:19 serverc sshd-session[3204]: pam_unix(sshd:session): session closed for user student
+Nov 21 20:58:27 serverc polkitd[773]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 21 20:58:27 serverc polkitd[773]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 21 20:58:27 serverc polkitd[773]: Finished loading, compiling and executing 13 rules
+Nov 21 20:58:27 serverc polkitd[773]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 21 20:58:28 serverc sshd[942]: Server listening on 0.0.0.0 port 22.
+Nov 21 20:58:28 serverc sshd[942]: Server listening on :: port 22.
+Nov 21 20:58:28 serverc systemd[1072]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 21 20:58:29 serverc gdm-launch-environment][1002]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 21 20:58:31 serverc polkitd[773]: Registered Authentication Agent for unix-session:c1 (system bus name :1.25 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 21 21:12:10 serverc sshd-session[2483]: Accepted publickey for student from 192.168.122.44 port 58436 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 21 21:12:10 serverc systemd[2487]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:12:10 serverc sshd-session[2483]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:12:11 serverc sudo[2707]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-qcxecdkfcedywmefkxkjfsvphfnlnrab ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795275730.5547225-23-78393720162247/AnsiballZ_setup.py'
+Nov 21 21:12:11 serverc sudo[2707]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 21:12:27 serverc sudo[2707]: pam_unix(sudo:session): session closed for user root
+Nov 21 21:12:28 serverc sudo[2921]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-gnkgyekotifhsnkbqalikxbyvegyithz ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795275747.4612434-63-244963678634519/AnsiballZ_systemd.py'
+Nov 21 21:12:28 serverc sudo[2921]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 21:12:43 serverc sudo[2921]: pam_unix(sudo:session): session closed for user root
+Nov 21 21:12:50 serverc sshd-session[2504]: Connection closed by 192.168.122.44 port 58436
+Nov 21 21:12:50 serverc sshd-session[2483]: pam_unix(sshd:session): session closed for user student
+Nov 21 21:34:24 serverc sshd-session[2985]: Accepted publickey for student from 192.168.122.44 port 50204 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 21 21:34:24 serverc systemd[2989]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:34:25 serverc sshd-session[2985]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:34:25 serverc sudo[3210]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-wzzrvxwrjymdysrcjvcgbupoxfffegov ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795277065.2452593-23-65903920211130/AnsiballZ_setup.py'
+Nov 21 21:34:25 serverc sudo[3210]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 21:34:41 serverc sudo[3210]: pam_unix(sudo:session): session closed for user root
+Nov 21 21:34:42 serverc sudo[3425]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-mthlisxkajvgttqfgcuzgjyruetzhfgk ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795277082.0296416-62-49526759891824/AnsiballZ_user.py'
+Nov 21 21:34:42 serverc sudo[3425]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 21:34:42 serverc useradd[3432]: new group: name=Ansible_Admin, GID=1001
+Nov 21 21:34:42 serverc useradd[3432]: new user: name=Ansible_Admin, UID=1001, GID=1001, home=/home/Ansible_Admin, shell=/bin/bash, from=/dev/pts/1
+Nov 21 21:34:42 serverc sudo[3425]: pam_unix(sudo:session): session closed for user root
+Nov 21 21:34:43 serverc sshd-session[3007]: Connection closed by 192.168.122.44 port 50204
+Nov 21 21:34:43 serverc sshd-session[2985]: pam_unix(sshd:session): session closed for user student
+Nov 21 21:35:28 serverc sshd-session[3469]: Accepted publickey for student from 192.168.122.1 port 39786 ssh2: ED25519 SHA256:NcvPPRhWFLWVg2Bv2kkvcc3uSFj/Rgyimz0kz0DSXkI
+Nov 21 21:35:28 serverc systemd[3473]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:35:29 serverc sshd-session[3469]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:35:34 serverc sshd-session[3490]: Received disconnect from 192.168.122.1 port 39786:11: disconnected by user
+Nov 21 21:35:34 serverc sshd-session[3490]: Disconnected from user student 192.168.122.1 port 39786
+Nov 21 21:35:34 serverc sshd-session[3469]: pam_unix(sshd:session): session closed for user student
+Nov 21 21:38:49 serverc sshd-session[3531]: Accepted publickey for student from 192.168.122.44 port 51432 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 21 21:38:49 serverc systemd[3535]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:38:49 serverc sshd-session[3531]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:38:50 serverc sudo[3754]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-msyjafnphnpstwkhimbrhtsvamxphzic ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795277329.570488-23-102407845180727/AnsiballZ_setup.py'
+Nov 21 21:38:50 serverc sudo[3754]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 21:39:06 serverc sudo[3754]: pam_unix(sudo:session): session closed for user root
+Nov 21 21:39:07 serverc sudo[3968]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-zhmbimpqimemblqrlyuicqfzichwepib ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795277346.6107457-63-88650696545347/AnsiballZ_user.py'
+Nov 21 21:39:07 serverc sudo[3968]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 21:39:07 serverc useradd[3975]: new group: name=akash, GID=1002
+Nov 21 21:39:07 serverc useradd[3975]: new user: name=akash, UID=1002, GID=1002, home=/home/akash, shell=/bin/bash, from=/dev/pts/1
+Nov 21 21:39:07 serverc sudo[3968]: pam_unix(sudo:session): session closed for user root
+Nov 21 21:39:07 serverc sshd-session[3551]: Connection closed by 192.168.122.44 port 51432
+Nov 21 21:39:07 serverc sshd-session[3531]: pam_unix(sshd:session): session closed for user student
+Nov 21 21:40:30 serverc sshd-session[4013]: Accepted publickey for student from 192.168.122.44 port 41498 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 21 21:40:30 serverc systemd[4017]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:40:30 serverc sshd-session[4013]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:40:31 serverc sudo[4236]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-gdjnnmczkovlvyaqgohgimrwmxkmfign ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795277430.981907-23-7503784739298/AnsiballZ_setup.py'
+Nov 21 21:40:31 serverc sudo[4236]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 21:40:47 serverc sudo[4236]: pam_unix(sudo:session): session closed for user root
+Nov 21 21:40:48 serverc sudo[4451]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-mxzftoclfhppafmswathsqqipdwfsvcv ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795277447.7748644-63-11568034946412/AnsiballZ_user.py'
+Nov 21 21:40:48 serverc sudo[4451]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 21 21:40:48 serverc sudo[4451]: pam_unix(sudo:session): session closed for user root
+Nov 21 21:40:48 serverc sshd-session[4033]: Connection closed by 192.168.122.44 port 41498
+Nov 21 21:40:48 serverc sshd-session[4013]: pam_unix(sshd:session): session closed for user student
+Nov 21 21:41:48 serverc sshd-session[4489]: Accepted publickey for student from 192.168.122.1 port 44396 ssh2: ED25519 SHA256:NcvPPRhWFLWVg2Bv2kkvcc3uSFj/Rgyimz0kz0DSXkI
+Nov 21 21:41:48 serverc systemd[4493]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:41:48 serverc sshd-session[4489]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 21 21:42:02 serverc sshd-session[4510]: Received disconnect from 192.168.122.1 port 44396:11: disconnected by user
+Nov 21 21:42:02 serverc sshd-session[4510]: Disconnected from user student 192.168.122.1 port 44396
+Nov 21 21:42:02 serverc sshd-session[4489]: pam_unix(sshd:session): session closed for user student
+Nov 23 05:45:29 serverc polkitd[773]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 23 05:45:29 serverc polkitd[773]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 23 05:45:29 serverc polkitd[773]: Finished loading, compiling and executing 13 rules
+Nov 23 05:45:29 serverc polkitd[773]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 23 05:45:30 serverc sshd[948]: Server listening on 0.0.0.0 port 22.
+Nov 23 05:45:30 serverc sshd[948]: Server listening on :: port 22.
+Nov 23 05:45:30 serverc systemd[1072]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 23 05:45:31 serverc gdm-launch-environment][1012]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 23 05:45:33 serverc polkitd[773]: Registered Authentication Agent for unix-session:c1 (system bus name :1.25 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 23 05:45:38 serverc sshd-session[2462]: Accepted publickey for student from 192.168.122.44 port 60718 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 23 05:45:38 serverc systemd[2466]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 23 05:45:38 serverc sshd-session[2462]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 23 05:46:38 serverc sshd-session[2482]: Received disconnect from 192.168.122.44 port 60718:11: disconnected by user
+Nov 23 05:46:38 serverc sshd-session[2482]: Disconnected from user student 192.168.122.44 port 60718
+Nov 23 05:46:38 serverc sshd-session[2462]: pam_unix(sshd:session): session closed for user student
+Nov 23 06:48:56 serverc polkitd[774]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 23 06:48:56 serverc polkitd[774]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 23 06:48:56 serverc polkitd[774]: Finished loading, compiling and executing 13 rules
+Nov 23 06:48:56 serverc polkitd[774]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 23 06:48:57 serverc sshd[941]: Server listening on 0.0.0.0 port 22.
+Nov 23 06:48:57 serverc sshd[941]: Server listening on :: port 22.
+Nov 23 06:48:58 serverc systemd[1073]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 23 06:48:58 serverc gdm-launch-environment][1024]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 23 06:49:00 serverc polkitd[774]: Registered Authentication Agent for unix-session:c1 (system bus name :1.25 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 23 07:31:01 serverc polkitd[772]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 23 07:31:01 serverc polkitd[772]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 23 07:31:01 serverc polkitd[772]: Finished loading, compiling and executing 13 rules
+Nov 23 07:31:01 serverc polkitd[772]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 23 07:31:03 serverc sshd[941]: Server listening on 0.0.0.0 port 22.
+Nov 23 07:31:03 serverc sshd[941]: Server listening on :: port 22.
+Nov 23 07:31:03 serverc systemd[1067]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 23 07:31:03 serverc gdm-launch-environment][1011]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 23 07:31:05 serverc polkitd[772]: Registered Authentication Agent for unix-session:c1 (system bus name :1.25 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 23 07:32:31 serverc sshd-session[2463]: Accepted publickey for student from 192.168.122.44 port 58202 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 23 07:32:31 serverc systemd[2467]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 23 07:32:31 serverc sshd-session[2463]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 23 07:32:32 serverc sudo[2686]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-uxjiadgxmepvovkhbosohkejcffnrvbx ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795399351.685704-22-237757254641266/AnsiballZ_setup.py'
+Nov 23 07:32:32 serverc sudo[2686]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 23 07:32:48 serverc sudo[2686]: pam_unix(sudo:session): session closed for user root
+Nov 23 07:32:49 serverc sudo[2900]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-hdsavfxdxootwckvsojycupqxgrdashn ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795399368.6891706-61-162253271837992/AnsiballZ_stat.py'
+Nov 23 07:32:49 serverc sudo[2900]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 23 07:32:49 serverc sudo[2900]: pam_unix(sudo:session): session closed for user root
+Nov 23 07:32:50 serverc sudo[3046]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-fdrmrwidppknbditrotwojaixkojaqis ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795399368.6891706-61-162253271837992/AnsiballZ_copy.py'
+Nov 23 07:32:50 serverc sudo[3046]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 23 07:32:50 serverc sudo[3046]: pam_unix(sudo:session): session closed for user root
+Nov 23 07:32:50 serverc sudo[3225]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ueoyvyprwwinctfennbextsnjzzrllrc ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795399370.6088665-106-13093337445100/AnsiballZ_stat.py'
+Nov 23 07:32:50 serverc sudo[3225]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 23 07:32:51 serverc sudo[3225]: pam_unix(sudo:session): session closed for user root
+Nov 23 07:32:51 serverc sshd-session[2483]: Connection closed by 192.168.122.44 port 58202
+Nov 23 07:32:51 serverc sshd-session[2463]: pam_unix(sshd:session): session closed for user student
+Nov 23 07:36:30 serverc sshd-session[3263]: Accepted publickey for student from 192.168.122.44 port 56640 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 23 07:36:30 serverc systemd[3267]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 23 07:36:30 serverc sshd-session[3263]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 23 07:36:31 serverc sudo[3487]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-zneibepbvlomrtwxwiwujrblfxdzleal ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795399590.6071827-22-226416568933878/AnsiballZ_setup.py'
+Nov 23 07:36:31 serverc sudo[3487]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 23 07:36:47 serverc sudo[3487]: pam_unix(sudo:session): session closed for user root
+Nov 23 07:36:47 serverc sudo[3701]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-uvknutvhklamvhaftcrswdclxwdxpjvf ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795399607.3768454-61-70720952847290/AnsiballZ_stat.py'
+Nov 23 07:36:47 serverc sudo[3701]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 23 07:36:47 serverc sudo[3701]: pam_unix(sudo:session): session closed for user root
+Nov 23 07:36:48 serverc sudo[3794]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-lpszratjyurihmiotmiyaooyveiyscyt ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795399607.3768454-61-70720952847290/AnsiballZ_file.py'
+Nov 23 07:36:48 serverc sudo[3794]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 23 07:36:48 serverc sudo[3794]: pam_unix(sudo:session): session closed for user root
+Nov 23 07:36:48 serverc sudo[3973]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ohsizkbwqzyshbgrmvdtfeivpjfiwpqy ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795399608.6721373-97-45246136341628/AnsiballZ_stat.py'
+Nov 23 07:36:48 serverc sudo[3973]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 23 07:36:49 serverc sudo[3973]: pam_unix(sudo:session): session closed for user root
+Nov 23 07:36:49 serverc sudo[4119]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-vnwpftcyxlpbwyalquylrcqnxtiinzpo ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795399608.6721373-97-45246136341628/AnsiballZ_copy.py'
+Nov 23 07:36:49 serverc sudo[4119]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 23 07:36:49 serverc sudo[4119]: pam_unix(sudo:session): session closed for user root
+Nov 23 07:36:50 serverc sshd-session[3284]: Connection closed by 192.168.122.44 port 56640
+Nov 23 07:36:50 serverc sshd-session[3263]: pam_unix(sshd:session): session closed for user student
+Nov 24 06:52:32 serverc polkitd[774]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 24 06:52:32 serverc polkitd[774]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 24 06:52:32 serverc polkitd[774]: Finished loading, compiling and executing 13 rules
+Nov 24 06:52:32 serverc polkitd[774]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 24 06:52:33 serverc sshd[953]: Server listening on 0.0.0.0 port 22.
+Nov 24 06:52:33 serverc sshd[953]: Server listening on :: port 22.
+Nov 24 06:52:34 serverc systemd[1084]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 24 06:52:34 serverc gdm-launch-environment][1019]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 24 06:52:36 serverc polkitd[774]: Registered Authentication Agent for unix-session:c1 (system bus name :1.25 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 24 06:53:05 serverc sshd-session[2469]: Accepted publickey for student from 192.168.122.44 port 38502 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 24 06:53:05 serverc systemd[2473]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 06:53:06 serverc sshd-session[2469]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 06:53:06 serverc sudo[2692]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-juvvbsiitxcyhugxjudcesyorxhdzqac ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795483386.2094707-21-87386095546300/AnsiballZ_setup.py'
+Nov 24 06:53:06 serverc sudo[2692]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 06:53:22 serverc sudo[2692]: pam_unix(sudo:session): session closed for user root
+Nov 24 06:53:23 serverc sudo[2912]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-fztnqpsughvpnesvmvnlrztlhgnesxgd ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795483402.9867873-34-273875733476548/AnsiballZ_dnf.py'
+Nov 24 06:53:23 serverc sudo[2912]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 06:54:58 serverc sudo[2912]: pam_unix(sudo:session): session closed for user root
+Nov 24 06:54:58 serverc sudo[3108]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-dwybdmyihigyyeecxnnnojhgxbfsgsxy ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795483498.5666537-34-265406956532754/AnsiballZ_dnf.py'
+Nov 24 06:54:58 serverc sudo[3108]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 06:55:05 serverc sudo[3108]: pam_unix(sudo:session): session closed for user root
+Nov 24 06:55:05 serverc sudo[3290]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-izoswnshisdmozfajrolukejearvszwb ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795483505.230319-49-72631330230051/AnsiballZ_systemd.py'
+Nov 24 06:55:05 serverc sudo[3290]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 06:55:21 serverc sudo[3290]: pam_unix(sudo:session): session closed for user root
+Nov 24 06:55:21 serverc sudo[3476]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-zeywkianijyhtclqcaehlzexzfqgsekg ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795483521.4292412-49-21926937790589/AnsiballZ_systemd.py'
+Nov 24 06:55:21 serverc sudo[3476]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 06:55:21 serverc sudo[3476]: pam_unix(sudo:session): session closed for user root
+Nov 24 06:55:22 serverc sshd-session[2489]: Connection closed by 192.168.122.44 port 38502
+Nov 24 06:55:22 serverc sshd-session[2469]: pam_unix(sshd:session): session closed for user student
+Nov 24 08:42:19 serverc polkitd[772]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 24 08:42:19 serverc polkitd[772]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 24 08:42:19 serverc polkitd[772]: Finished loading, compiling and executing 13 rules
+Nov 24 08:42:19 serverc polkitd[772]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 24 08:42:20 serverc sshd[938]: Server listening on 0.0.0.0 port 22.
+Nov 24 08:42:20 serverc sshd[938]: Server listening on :: port 22.
+Nov 24 08:42:20 serverc systemd[1094]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 24 08:42:21 serverc gdm-launch-environment][1030]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 24 08:42:23 serverc polkitd[772]: Registered Authentication Agent for unix-session:c1 (system bus name :1.25 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 24 08:43:09 serverc sshd-session[2470]: Accepted publickey for student from 192.168.122.44 port 38840 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 24 08:43:10 serverc systemd[2474]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:43:10 serverc sshd-session[2470]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:43:19 serverc sshd-session[2490]: Received disconnect from 192.168.122.44 port 38840:11: disconnected by user
+Nov 24 08:43:19 serverc sshd-session[2490]: Disconnected from user student 192.168.122.44 port 38840
+Nov 24 08:43:19 serverc sshd-session[2470]: pam_unix(sshd:session): session closed for user student
+Nov 24 08:43:52 serverc sshd-session[2534]: Accepted publickey for student from 192.168.122.44 port 35648 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 24 08:43:52 serverc systemd[2538]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:43:53 serverc sshd-session[2534]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:44:14 serverc sudo[2620]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/dnf remove httpd
+Nov 24 08:44:14 serverc sudo[2620]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 08:44:21 serverc sudo[2620]: pam_unix(sudo:session): session closed for user root
+Nov 24 08:44:25 serverc sshd-session[2554]: Received disconnect from 192.168.122.44 port 35648:11: disconnected by user
+Nov 24 08:44:25 serverc sshd-session[2554]: Disconnected from user student 192.168.122.44 port 35648
+Nov 24 08:44:25 serverc sshd-session[2534]: pam_unix(sshd:session): session closed for user student
+Nov 24 08:48:56 serverc sshd-session[2875]: Accepted publickey for student from 192.168.122.44 port 41574 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 24 08:48:56 serverc systemd[2879]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:48:56 serverc sshd-session[2875]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:48:57 serverc sudo[3100]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-pfqzehnmylxspapqwtmibhkxdpqtndfl ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795490336.8493488-23-22111527402520/AnsiballZ_setup.py'
+Nov 24 08:48:57 serverc sudo[3100]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 08:49:13 serverc sudo[3100]: pam_unix(sudo:session): session closed for user root
+Nov 24 08:49:14 serverc sudo[3315]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-dpjsbehhondzzdbyyrjmkegrhnfeiace ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795490353.8339825-63-44687734012099/AnsiballZ_dnf.py'
+Nov 24 08:49:14 serverc sudo[3315]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 08:49:23 serverc sudo[3315]: pam_unix(sudo:session): session closed for user root
+Nov 24 08:49:24 serverc sshd-session[2897]: Connection closed by 192.168.122.44 port 41574
+Nov 24 08:49:24 serverc sshd-session[2875]: pam_unix(sshd:session): session closed for user student
+Nov 24 08:50:24 serverc sshd-session[3725]: Accepted publickey for student from 192.168.122.44 port 47040 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 24 08:50:24 serverc systemd[3729]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:50:25 serverc sshd-session[3725]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:50:25 serverc sudo[3950]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ehuvektdmioosoenxhyscsdwixznfmwa ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795490425.1246932-24-83272822507928/AnsiballZ_setup.py'
+Nov 24 08:50:25 serverc sudo[3950]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 08:50:41 serverc sudo[3950]: pam_unix(sudo:session): session closed for user root
+Nov 24 08:50:42 serverc sudo[4165]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-avvusnrnryaqjirwxttkjwkwnllhsyyq ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795490441.8544574-63-145629049901276/AnsiballZ_dnf.py'
+Nov 24 08:50:42 serverc sudo[4165]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 08:50:47 serverc sudo[4165]: pam_unix(sudo:session): session closed for user root
+Nov 24 08:51:47 serverc sshd-session[3747]: Received disconnect from 192.168.122.44 port 47040:11: disconnected by user
+Nov 24 08:51:47 serverc sshd-session[3747]: Disconnected from user student 192.168.122.44 port 47040
+Nov 24 08:51:47 serverc sshd-session[3725]: pam_unix(sshd:session): session closed for user student
+Nov 24 08:53:56 serverc sshd-session[4426]: Accepted publickey for student from 192.168.122.44 port 38262 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 24 08:53:56 serverc systemd[4430]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:53:56 serverc sshd-session[4426]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 08:53:57 serverc sudo[4649]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-rbixlmavjpdepwzdnukrjdythtvrrjas ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795490636.6940897-23-64653816442560/AnsiballZ_setup.py'
+Nov 24 08:53:57 serverc sudo[4649]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 08:54:13 serverc sudo[4649]: pam_unix(sudo:session): session closed for user root
+Nov 24 08:54:14 serverc sudo[4863]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-kszrflikindsyqwnxmiiuriavoqhmuzx ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795490653.5263722-63-45918922818680/AnsiballZ_dnf.py'
+Nov 24 08:54:14 serverc sudo[4863]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 08:54:20 serverc sudo[4863]: pam_unix(sudo:session): session closed for user root
+Nov 24 08:54:20 serverc sshd-session[4446]: Connection closed by 192.168.122.44 port 38262
+Nov 24 08:54:20 serverc sshd-session[4426]: pam_unix(sshd:session): session closed for user student
+Nov 24 09:02:14 serverc sshd-session[4920]: Accepted publickey for student from 192.168.122.1 port 49778 ssh2: ED25519 SHA256:NcvPPRhWFLWVg2Bv2kkvcc3uSFj/Rgyimz0kz0DSXkI
+Nov 24 09:02:14 serverc systemd[4924]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 09:02:14 serverc sshd-session[4920]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 09:02:23 serverc sudo[4976]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/sbin/setenforce 0
+Nov 24 09:02:23 serverc sudo[4976]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 09:02:23 serverc sudo[4976]: pam_unix(sudo:session): session closed for user root
+Nov 24 09:02:29 serverc sshd-session[4941]: Received disconnect from 192.168.122.1 port 49778:11: disconnected by user
+Nov 24 09:02:29 serverc sshd-session[4941]: Disconnected from user student 192.168.122.1 port 49778
+Nov 24 09:02:29 serverc sshd-session[4920]: pam_unix(sshd:session): session closed for user student
+Nov 24 09:07:43 serverc sshd-session[4988]: Accepted publickey for student from 192.168.122.44 port 47314 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 24 09:07:43 serverc systemd[4992]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 09:07:43 serverc sshd-session[4988]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 09:07:44 serverc sudo[5213]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ujohuaskvmafnqopculdhvoswoffisqo ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795491463.482889-23-64456673569233/AnsiballZ_setup.py'
+Nov 24 09:07:44 serverc sudo[5213]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 09:08:00 serverc sudo[5213]: pam_unix(sudo:session): session closed for user root
+Nov 24 09:08:00 serverc sudo[5427]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-giejpibgnkaezcqqopnjjgxjhjxhdciw ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795491480.433934-63-188022525560325/AnsiballZ_stat.py'
+Nov 24 09:08:00 serverc sudo[5427]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 09:08:01 serverc sudo[5427]: pam_unix(sudo:session): session closed for user root
+Nov 24 09:08:01 serverc sudo[5575]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-nlwwlrdoywqdkwjmmtkmqptzdamhpvwh ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795491480.433934-63-188022525560325/AnsiballZ_copy.py'
+Nov 24 09:08:01 serverc sudo[5575]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 09:08:01 serverc sudo[5575]: pam_unix(sudo:session): session closed for user root
+Nov 24 09:08:02 serverc sshd-session[5010]: Connection closed by 192.168.122.44 port 47314
+Nov 24 09:08:02 serverc sshd-session[4988]: pam_unix(sshd:session): session closed for user student
+Nov 24 09:09:50 serverc sshd-session[5611]: Accepted publickey for student from 192.168.122.44 port 36066 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 24 09:09:50 serverc systemd[5615]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 09:09:50 serverc sshd-session[5611]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 24 09:09:51 serverc sudo[5834]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-iksssphwaeoqjoqokxczkqtcofrdwduc ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795491591.0094438-24-205548406018756/AnsiballZ_setup.py'
+Nov 24 09:09:51 serverc sudo[5834]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 09:10:07 serverc sudo[5834]: pam_unix(sudo:session): session closed for user root
+Nov 24 09:10:08 serverc sudo[6048]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-yuvpkbltuercyzgnafekdrctmsnxvowp ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795491607.7763913-63-252277883352408/AnsiballZ_stat.py'
+Nov 24 09:10:08 serverc sudo[6048]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 09:10:08 serverc sudo[6048]: pam_unix(sudo:session): session closed for user root
+Nov 24 09:10:08 serverc sudo[6141]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-yqxfiqnscwxwdniatkhsnkpehgbvsnod ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795491607.7763913-63-252277883352408/AnsiballZ_file.py'
+Nov 24 09:10:08 serverc sudo[6141]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 24 09:10:08 serverc sudo[6141]: pam_unix(sudo:session): session closed for user root
+Nov 24 09:10:09 serverc sshd-session[5631]: Connection closed by 192.168.122.44 port 36066
+Nov 24 09:10:09 serverc sshd-session[5611]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:06:25 serverc polkitd[775]: Loading rules from directory /etc/polkit-1/rules.d
+Nov 25 08:06:25 serverc polkitd[775]: Loading rules from directory /usr/share/polkit-1/rules.d
+Nov 25 08:06:25 serverc polkitd[775]: Finished loading, compiling and executing 13 rules
+Nov 25 08:06:25 serverc polkitd[775]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Nov 25 08:06:26 serverc sshd[955]: Server listening on 0.0.0.0 port 22.
+Nov 25 08:06:26 serverc sshd[955]: Server listening on :: port 22.
+Nov 25 08:06:26 serverc sshd-session[980]: Accepted publickey for student from 192.168.122.44 port 60794 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:06:26 serverc systemd[1063]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:06:26 serverc systemd[1078]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Nov 25 08:06:26 serverc gdm-launch-environment][1038]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Nov 25 08:06:26 serverc sshd-session[980]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:06:26 serverc sshd-session[1298]: Connection closed by 192.168.122.44 port 60794
+Nov 25 08:06:26 serverc sshd-session[980]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:06:29 serverc polkitd[775]: Registered Authentication Agent for unix-session:c1 (system bus name :1.29 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Nov 25 08:06:47 serverc sshd-session[2507]: Accepted publickey for student from 192.168.122.44 port 60240 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:06:47 serverc systemd[2511]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:06:48 serverc sshd-session[2507]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:06:48 serverc sudo[2730]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-plkyxynspvozqfheeicrobyoadszltox ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795574208.1754527-21-85503557360776/AnsiballZ_setup.py'
+Nov 25 08:06:48 serverc sudo[2730]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:07:04 serverc sudo[2730]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:07:05 serverc sshd-session[2527]: Connection closed by 192.168.122.44 port 60240
+Nov 25 08:07:05 serverc sshd-session[2507]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:07:37 serverc sshd-session[2809]: Accepted publickey for student from 192.168.122.44 port 42216 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:07:37 serverc systemd[2813]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:07:37 serverc sshd-session[2809]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:07:38 serverc sudo[3032]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-pqxgctbtauqsydpklgxxxwzhhvovdnts ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795574257.688933-21-62540647093453/AnsiballZ_setup.py'
+Nov 25 08:07:38 serverc sudo[3032]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:07:54 serverc sudo[3032]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:07:54 serverc sudo[3246]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-wihthwnulchewzofywkgraulfbqeigep ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795574274.3775494-34-141988021569180/AnsiballZ_dnf.py'
+Nov 25 08:07:54 serverc sudo[3246]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:09:31 serverc sudo[3246]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:09:31 serverc sshd-session[2829]: Connection closed by 192.168.122.44 port 42216
+Nov 25 08:09:31 serverc sshd-session[2809]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:14:39 serverc sshd-session[3299]: Accepted publickey for student from 192.168.122.44 port 39712 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:14:39 serverc systemd[3303]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:14:39 serverc sshd-session[3299]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:14:40 serverc sudo[3524]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-jndyghrvakyfsdrixenlxdwvijvfcvyy ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795574679.9355743-21-24201766522969/AnsiballZ_setup.py'
+Nov 25 08:14:40 serverc sudo[3524]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:14:56 serverc sudo[3524]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:14:56 serverc sshd-session[3321]: Connection closed by 192.168.122.44 port 39712
+Nov 25 08:14:56 serverc sshd-session[3299]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:19:28 serverc sshd-session[3597]: Accepted publickey for student from 192.168.122.44 port 45378 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:19:28 serverc systemd[3601]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:19:29 serverc sshd-session[3597]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:20:45 serverc sshd-session[3617]: Received disconnect from 192.168.122.44 port 45378:11: disconnected by user
+Nov 25 08:20:45 serverc sshd-session[3617]: Disconnected from user student 192.168.122.44 port 45378
+Nov 25 08:20:45 serverc sshd-session[3597]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:23:50 serverc sshd-session[3887]: Accepted publickey for student from 192.168.122.44 port 59670 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:23:50 serverc systemd[3891]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:23:50 serverc sshd-session[3887]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:23:51 serverc sudo[4110]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-gyzwastwkgucbupovpohtfqlhqhzzzpl ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795575230.660249-21-70457597315883/AnsiballZ_setup.py'
+Nov 25 08:23:51 serverc sudo[4110]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:24:07 serverc sudo[4110]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:24:07 serverc sudo[4327]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-mnidrccielqxvsqclzixkydsripbkhvv ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795575247.368202-34-37311888286645/AnsiballZ_systemd.py'
+Nov 25 08:24:07 serverc sudo[4327]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:24:23 serverc sudo[4327]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:24:23 serverc sshd-session[3907]: Connection closed by 192.168.122.44 port 59670
+Nov 25 08:24:23 serverc sshd-session[3887]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:25:24 serverc sshd-session[4420]: Accepted publickey for student from 192.168.122.44 port 60464 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:25:24 serverc systemd[4424]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:25:24 serverc sshd-session[4420]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:25:25 serverc sudo[4643]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-jvkwcybhvmodrrmloqjoubgksuhvgrzw ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795575324.4675353-21-205673306017652/AnsiballZ_setup.py'
+Nov 25 08:25:25 serverc sudo[4643]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:25:41 serverc sudo[4643]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:25:41 serverc sshd-session[4440]: Connection closed by 192.168.122.44 port 60464
+Nov 25 08:25:41 serverc sshd-session[4420]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:26:23 serverc sshd-session[4713]: Accepted publickey for student from 192.168.122.44 port 48354 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:26:23 serverc systemd[4717]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:26:23 serverc sshd-session[4713]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:26:24 serverc sudo[4936]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-qpannqaxpoclkknhftutvbswjizjtpcr ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795575383.7058935-21-137358928728267/AnsiballZ_setup.py'
+Nov 25 08:26:24 serverc sudo[4936]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:26:40 serverc sudo[4936]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:26:40 serverc sudo[5151]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-motukgqdmldbjddaalxnuwrfnqgmvhxh ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795575400.3528636-34-44461802185070/AnsiballZ_systemd.py'
+Nov 25 08:26:40 serverc sudo[5151]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:26:56 serverc sudo[5151]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:26:56 serverc sshd-session[4733]: Connection closed by 192.168.122.44 port 48354
+Nov 25 08:26:56 serverc sshd-session[4713]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:27:48 serverc sshd-session[5205]: Accepted publickey for student from 192.168.122.1 port 33520 ssh2: ED25519 SHA256:NcvPPRhWFLWVg2Bv2kkvcc3uSFj/Rgyimz0kz0DSXkI
+Nov 25 08:27:48 serverc systemd[5209]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:27:48 serverc sshd-session[5205]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:28:01 serverc sudo[5277]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/dnf remove nginx
+Nov 25 08:28:01 serverc sudo[5277]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:28:09 serverc sudo[5277]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:38:40 serverc sshd-session[5225]: Received disconnect from 192.168.122.1 port 33520:11: disconnected by user
+Nov 25 08:38:40 serverc sshd-session[5225]: Disconnected from user student 192.168.122.1 port 33520
+Nov 25 08:38:40 serverc sshd-session[5205]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:39:29 serverc sshd-session[5807]: Accepted publickey for student from 192.168.122.44 port 41518 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:39:29 serverc systemd[5811]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:39:29 serverc sshd-session[5807]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:39:30 serverc sudo[6032]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-eqwyifrbknsmjahcomkjfzaiafonfytb ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795576169.908999-23-35373509958265/AnsiballZ_setup.py'
+Nov 25 08:39:30 serverc sudo[6032]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:39:46 serverc sudo[6032]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:39:47 serverc sudo[6247]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-duczhtemkominphtbdfqhpexzuzmpzhv ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795576186.7666402-63-19485869779785/AnsiballZ_systemd.py'
+Nov 25 08:39:47 serverc sudo[6247]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:39:47 serverc sudo[6247]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:39:47 serverc sshd-session[5829]: Connection closed by 192.168.122.44 port 41518
+Nov 25 08:39:47 serverc sshd-session[5807]: pam_unix(sshd:session): session closed for user student
+Nov 25 08:59:37 serverc sshd-session[6289]: Accepted publickey for student from 192.168.122.44 port 42440 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 08:59:37 serverc systemd[6293]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:59:38 serverc sshd-session[6289]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 08:59:38 serverc sudo[6515]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-uafmaawaxsgefgmvbrhbxzdftbixgdgr ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795577378.1508217-21-232440456078034/AnsiballZ_setup.py'
+Nov 25 08:59:38 serverc sudo[6515]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:59:54 serverc sudo[6515]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:59:55 serverc sudo[6729]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-wddgoyrlammyyrvwwrpxmwpuuhobltji ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795577394.8193638-34-113108720282157/AnsiballZ_stat.py'
+Nov 25 08:59:55 serverc sudo[6729]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:59:55 serverc sudo[6729]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:59:55 serverc sudo[6822]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-aukdobhkofwyzgxzozzwexzyccnqanqo ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795577394.8193638-34-113108720282157/AnsiballZ_stat.py'
+Nov 25 08:59:55 serverc sudo[6822]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:59:55 serverc sudo[6822]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:59:56 serverc sudo[6968]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-yvbhmqvigfhttcsntambojllebqgnwyl ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795577394.8193638-34-113108720282157/AnsiballZ_copy.py'
+Nov 25 08:59:56 serverc sudo[6968]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 08:59:56 serverc sudo[6968]: pam_unix(sudo:session): session closed for user root
+Nov 25 08:59:56 serverc sshd-session[6312]: Connection closed by 192.168.122.44 port 42440
+Nov 25 08:59:56 serverc sshd-session[6289]: pam_unix(sshd:session): session closed for user student
+Nov 25 09:00:06 serverc sshd-session[7002]: Accepted publickey for student from 192.168.122.44 port 49304 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 09:00:06 serverc sshd-session[7002]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:01:35 serverc sshd-session[7005]: Received disconnect from 192.168.122.44 port 49304:11: disconnected by user
+Nov 25 09:01:35 serverc sshd-session[7005]: Disconnected from user student 192.168.122.44 port 49304
+Nov 25 09:01:35 serverc sshd-session[7002]: pam_unix(sshd:session): session closed for user student
+Nov 25 09:03:33 serverc sshd-session[7076]: Accepted publickey for student from 192.168.122.44 port 50280 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 09:03:33 serverc systemd[7080]: pam_unix(systemd-user:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:03:33 serverc sshd-session[7076]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:03:46 serverc sshd-session[7303]: Accepted publickey for student from 192.168.122.1 port 45456 ssh2: ED25519 SHA256:NcvPPRhWFLWVg2Bv2kkvcc3uSFj/Rgyimz0kz0DSXkI
+Nov 25 09:03:46 serverc sshd-session[7303]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:03:51 serverc sshd-session[7096]: Connection closed by 192.168.122.44 port 50280
+Nov 25 09:03:51 serverc sshd-session[7076]: pam_unix(sshd:session): session closed for user student
+Nov 25 09:26:58 serverc sshd-session[7588]: Accepted publickey for student from 192.168.122.44 port 42040 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 09:26:58 serverc sshd-session[7588]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:27:16 serverc sshd-session[7591]: Connection closed by 192.168.122.44 port 42040
+Nov 25 09:27:16 serverc sshd-session[7588]: pam_unix(sshd:session): session closed for user student
+Nov 25 09:29:09 serverc sshd-session[8035]: Accepted publickey for student from 192.168.122.44 port 45250 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 09:29:09 serverc sshd-session[8035]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:29:27 serverc sshd-session[8038]: Connection closed by 192.168.122.44 port 45250
+Nov 25 09:29:27 serverc sshd-session[8035]: pam_unix(sshd:session): session closed for user student
+Nov 25 09:30:55 serverc sshd-session[8477]: Accepted publickey for student from 192.168.122.44 port 33308 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 09:30:55 serverc sshd-session[8477]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:31:13 serverc sshd-session[8480]: Connection closed by 192.168.122.44 port 33308
+Nov 25 09:31:13 serverc sshd-session[8477]: pam_unix(sshd:session): session closed for user student
+Nov 25 09:32:00 serverc sshd-session[8935]: Accepted publickey for student from 192.168.122.44 port 42060 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 09:32:00 serverc sshd-session[8935]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:32:17 serverc sshd-session[8938]: Connection closed by 192.168.122.44 port 42060
+Nov 25 09:32:17 serverc sshd-session[8935]: pam_unix(sshd:session): session closed for user student
+Nov 25 09:36:15 serverc sshd-session[9379]: Accepted publickey for student from 192.168.122.44 port 40530 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 09:36:15 serverc sshd-session[9379]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:36:33 serverc sshd-session[9382]: Connection closed by 192.168.122.44 port 40530
+Nov 25 09:36:33 serverc sshd-session[9379]: pam_unix(sshd:session): session closed for user student
+Nov 25 09:40:18 serverc sshd-session[9825]: Accepted publickey for student from 192.168.122.44 port 38844 ssh2: ED25519 SHA256:8HMhBA+ZZmtIgMEyGAcoA6j3iL3EsLLIeK8pDUAw0GA
+Nov 25 09:40:18 serverc sshd-session[9825]: pam_unix(sshd:session): session opened for user student(uid=1000) by student(uid=0)
+Nov 25 09:40:19 serverc sudo[10031]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-cilqrkqrfhtblzppqnhutqhkgajnzwpg ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1795579818.683954-21-92639853591161/AnsiballZ_setup.py'
+Nov 25 09:40:19 serverc sudo[10031]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1000)
+Nov 25 09:40:35 serverc sudo[10031]: pam_unix(sudo:session): session closed for user root

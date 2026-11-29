@@ -1,0 +1,17 @@
+---
+- name: Manage apache cfg gile on managed hosts
+  hosts: all
+  become: true
+  tasks:
+    - name: Change apache port no.
+      ansible.builtin.copy:
+        src: httpd.conf
+        dest: /etc/httpd/conf/httpd.conf      
+      notify: Restart apache service when port no changed
+
+  handlers:
+    - name: Restart apache
+      ansible.builtin.service:
+        name: httpd
+        state: restarted
+      listen: Restart apache service when port no changed

@@ -1,0 +1,37 @@
+---
+- name: Play-1 Configure webserver on Server-C
+  hosts: server_c
+  vars_files:
+    - pkg_cfg.yml
+  become: true
+  tasks:
+    - name: P1-Task-1 Install apache {{webserver_pkg}} package on server_c
+      ansible.builtin.dnf: 
+        name: "{{ webserver_pkg }}"
+        state: present
+
+    - name: P2-Task-2 Start and Enable apache {{webserver_svc}} service on server_c
+      ansible.builtin.service:
+        name: "{{ webserver_svc }}"
+        state: started
+        enabled: true
+
+    - name: P1-Task-3 Create webserver default file index.html on apache document root
+      ansible.builtin.copy:
+        content: "Ansible Managed Web Node \n"
+        dest: "{{ webserver_default_html_path }}"
+
+- name: Play-2 Configure db on server_b
+  hosts: server_b
+  become: true
+  tasks: 
+    - name: P2- Task-1 Install mariadb-server package on server_b
+      ansible.builtin.yum:
+        name: mariadb-server
+        state: installed
+
+    - name: P2-Task-2 Start db server service on server_b
+      ansible.builtin.systemd:
+        name: mariadb
+        state: started
+

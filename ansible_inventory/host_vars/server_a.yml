@@ -1,0 +1,2 @@
+webserver_html_file: /usr/share/nginx/html/index.html
+org_html_file: /usr/share/nginx/html/org.html
